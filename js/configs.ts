@@ -4,11 +4,12 @@ export default {
   appname: "overpass-turbo",
   // used for localStorage and openstreetmap.org/api/0.6/user/preferences
   settingNamespace: "overpass-ide",
-  defaultServer: "https://overpass-api.de/api/",
+  defaultServer: "https://overpass.ac3.org.co/api/",
   // the remaining suggestions are read from the wiki at runtime, see
   // js/overpass-servers.ts — these two are the fallback when it is unreachable
   // https://wiki.openstreetmap.org/wiki/Overpass_API#Public_Overpass_API_instances
   suggestedServers: [
+    "https://overpass.ac3.org.co/api/",
     "https://overpass-api.de/api/",
     "https://maps.mail.ru/osm/tools/overpass/api/",
     "https://overpass.private.coffee/api/"
@@ -28,8 +29,8 @@ export default {
     //"http://otile1.mqcdn.com/tiles/1.0.0/osm/{z}/{x}/{y}.jpg",
   ],
   defaultMapView: {
-    lat: 41.89,
-    lon: 12.492,
+    lat: 4.6381,
+    lon: -74.0841,
     zoom: 16
   },
   maxMapZoom: 20,
